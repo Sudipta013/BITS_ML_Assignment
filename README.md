@@ -136,6 +136,8 @@ Confusion-matrix counts (positive class = `>50K`):
 
 ---
 
-## 7. Screenshot
-
+## 7. Screenshots of execution in BITS LAB
+![prayogshala screenshot 1](results/prayogshala1.png)
+![prayogshala screenshot 2](results/prayogshala2.png)
+![prayogshala screenshot](results/prayogshala.png)
 
